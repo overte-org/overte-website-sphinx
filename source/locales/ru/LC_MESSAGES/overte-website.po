@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Overte Website\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-14 14:46+0000\n"
-"PO-Revision-Date: 2026-11-16 22:04+0000\n"
+"PO-Revision-Date: 2026-12-08 11:36+0000\n"
 "Last-Translator: Pavel Volkov <plvolkov14@gmail.com>\n"
 "Language-Team: Russian <https://weblate.overte.org/projects/overte/overte-"
 "website/ru/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/blog/2023-04-01_New_website.rst:5
@@ -3931,7 +3931,7 @@ msgstr "Некоторое свободное время в офисе"
 
 #: ../../source/gallery.rst:42 ../../source/gallery.rst:46
 msgid "74 working on the “Kraftwerk” Domain"
-msgstr "74 человека работают над доменом \"Kraftwerk\""
+msgstr "74 работает над доменом \"Kraftwerk\""
 
 #: ../../source/gallery.rst:49 ../../source/gallery.rst:53
 msgid "Hanging out on Maker Monday"
