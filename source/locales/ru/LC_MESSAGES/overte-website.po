@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Overte Website\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-14 14:46+0000\n"
-"PO-Revision-Date: 2026-12-08 11:36+0000\n"
+"PO-Revision-Date: 2026-12-11 07:36+0000\n"
 "Last-Translator: Pavel Volkov <plvolkov14@gmail.com>\n"
 "Language-Team: Russian <https://weblate.overte.org/projects/overte/overte-"
 "website/ru/>\n"
@@ -3826,7 +3826,7 @@ msgstr ""
 
 #: ../../source/downloads.rst:41
 msgid ":octicon:`server;0.9em;` Domain Server"
-msgstr ":octicon:`server;0.9em;` Доменный сервер"
+msgstr ":octicon:`server;0.9em;` Cервер Домена"
 
 #: ../../source/downloads.rst:43
 msgid ""
